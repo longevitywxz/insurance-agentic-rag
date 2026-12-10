@@ -1,0 +1,2 @@
+# This frozen fixture has a byte-level integrity contract. Preserve bytes on Windows and Linux.
+app/data/digital-after-sales-contract.json -text

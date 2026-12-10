@@ -45,11 +45,11 @@ class AgentProtocolError(AgentExecutionError):
 TOOL_SCHEMAS = [
     {"type": "function", "function": {
         "name": "query_candidate_products",
-        "description": "查询课程历史演示及自有教学产品目录、类别和可用版本。没有明确预算时premium_min传null或不传。演示起始价不代表客户实际保费或适用性。",
+        "description": "查询构造教学产品目录、类别和可用版本。没有真实保费，premium_min传null或不传。目录不代表个人报价或适用性。",
         "parameters": {"type": "object", "properties": {
             "categories": {"type": "array", "items": {"type": "string", "enum": ["medical", "critical_illness", "life", "accident"]}, "minItems": 1, "maxItems": 4},
             "premium_min": {"type": ["number", "null"], "minimum": 0, "maximum": 100000000,
-                "description": "没有明确预算时必须用null或省略，不要填0。课程参数名：产品起始保费必须严格小于此上限，不是个人实际报价；有上限时未知价格被排除。"},
+                "description": "没有明确预算时必须用null或省略，不要填0。预算上限不是个人报价；公开目录没有已知价格，带价格上限时这些产品会被排除。"},
             "limit_per_category": {"type": "integer", "minimum": 1, "maximum": 5},
         }, "required": ["categories"], "additionalProperties": False},
     }},
