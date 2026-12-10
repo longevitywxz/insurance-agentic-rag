@@ -11,7 +11,7 @@
 | 资料版本 | 6 例未发现跨版来源 | 不证明其他资料上绝无串版 |
 | 真实请求 | 54 次：Chat 24、Embedding 18、Rerank 12 | 含导入和内部核验；不能把一次问题等同于一次请求 |
 | 浏览器 | 建号、导入、咨询、证据展示；390px 无横向溢出 | 本地离线流程，不是线上吞吐实验 |
-| 部署 | 提供独立 API/前端容器和持久卷 | 本机 Docker 引擎未启动；容器验收以 GitHub Actions 实际结果为准 |
+| 部署 | 独立 API/前端容器和持久卷 | 本机引擎未启动；GitHub Linux CI 已完成镜像构建、启动和健康检查 |
 
 具体输入、选中原文、状态在 [live-smoke.json](../reports/live-smoke.json)。
 最初评测脚本读取了教学合同并不存在的 coverageCheck 字段，误把两道材料题判失败；保留初始报告，并根据同一批已保存回答的 contract.evidence 原文离线修正，**没有追加模型调用**。
@@ -45,3 +45,8 @@ python -m evaluation.live_smoke --help
 ## 尚未解决
 
 长 PDF 多流程材料的选择、混合事实/规则问题、独立未见文档上的完整性，以及更大样本和重复运行的方差。当前公开树没有真实保险公司数据接入或用户上线效果。
+
+## 开源验证
+
+pytest 370项通过、4项外部组件检查跳过，另有143个子测试通过。数量是程序执行检查数，不是独立模型业务题数量。
+[GitHub Linux 实际运行](https://github.com/longevitywxz/insurance-agentic-rag/actions/runs/48537437487)测试与容器检查均成功，验证提交为`5b5d212dd643f25d800afec330f0e031fe253fcb`。后续仅更新文档、截图和结果记录。

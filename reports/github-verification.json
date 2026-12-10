@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/longevitywxz/insurance-agentic-rag",
+  "head": "5b5d212dd643f25d800afec330f0e031fe253fcb",
+  "workflowRun": "https://github.com/longevitywxz/insurance-agentic-rag/actions/runs/48537437487",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "test",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/longevitywxz/insurance-agentic-rag/actions/runs/48537437487/job/149120388460"
+    },
+    {
+      "name": "container",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/longevitywxz/insurance-agentic-rag/actions/runs/48537437487/job/149120389214"
+    }
+  ]
+}
