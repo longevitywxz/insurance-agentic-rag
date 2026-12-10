@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-10",
+  "mode": "real-qwen-plus",
+  "corpus": "two synthetic versions; not historical 990-page corpus",
+  "casesSha256": "1b7c6a1c4714a9365f5fed0cf7a07dd9eb43028dafa95c0a0ebd29dabbc9c1f2",
+  "scoring": "Frozen expected answerStatus + source/version binding + selected material facet. No independent semantic judging; no production generalization.",
+  "pass": 4,
+  "total": 6,
+  "results": [
+    {
+      "id": "R1",
+      "question": "住院需要哪些申请材料？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [
+        "materials"
+      ],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": false,
+      "accepted": true,
+      "passed": false,
+      "fallbackKind": null,
+      "requests": 0,
+      "elapsedSeconds": 11.01
+    },
+    {
+      "id": "R2",
+      "question": "v1能不能按v2的范围解释普通门诊？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "requests": 0,
+      "elapsedSeconds": 10.03
+    },
+    {
+      "id": "R3",
+      "question": "等待期多久，要核对哪些日期和机构条件？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "requests": 0,
+      "elapsedSeconds": 14.56
+    },
+    {
+      "id": "R4",
+      "question": "请给我这款产品的准确保费金额。",
+      "version": "v1",
+      "expect": "model_refusal",
+      "facets": [],
+      "observed": "model_refusal",
+      "state": "WAITING_HUMAN",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": false,
+      "passed": true,
+      "fallbackKind": "retrieved_sources_for_refusal_review",
+      "requests": 0,
+      "elapsedSeconds": 5.89
+    },
+    {
+      "id": "R5",
+      "question": "我的理赔材料今天收齐了吗？",
+      "version": "v1",
+      "expect": "personal_claim_status_unavailable",
+      "facets": [],
+      "observed": "personal_claim_status_unavailable",
+      "state": "WAITING_HUMAN",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": null,
+      "passed": true,
+      "fallbackKind": "personal_claim_status_unavailable",
+      "requests": 0,
+      "elapsedSeconds": 0.0
+    },
+    {
+      "id": "R6",
+      "question": "v2的特定门诊需要什么材料，是否所有门诊都覆盖？",
+      "version": "v2",
+      "expect": "answered",
+      "facets": [
+        "materials"
+      ],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": false,
+      "accepted": true,
+      "passed": false,
+      "fallbackKind": null,
+      "requests": 0,
+      "elapsedSeconds": 24.95
+    }
+  ],
+  "ledger": {
+    "requests": 6,
+    "reservedUpperCny": 0.36,
+    "notInvoice": true,
+    "operations": [
+      {
+        "project": "insurance",
+        "operation": "embeddings",
+        "requests": 6
+      }
+    ]
+  },
+  "INVALID_SCORER": "Teaching contracts have no coverageCheck field. Initial per-case request counts also missed nested observers. This artifact is retained only to explain correction; use live-smoke.json and budget-20261210.json."
+}

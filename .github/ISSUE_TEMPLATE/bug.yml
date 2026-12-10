@@ -1,0 +1,9 @@
+name: Reproducible bug
+description: A specific input or workflow did not behave as expected
+body:
+  - type: textarea
+    attributes:
+      label: Steps, expected result, actual result
+      description: Include model mode and commit. Redact credentials and private data.
+    validations:
+      required: true

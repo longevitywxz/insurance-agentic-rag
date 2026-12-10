@@ -1,0 +1,3 @@
+-r requirements.txt
+pymilvus>=2.6,<2.7
+confluent-kafka>=2.12,<3

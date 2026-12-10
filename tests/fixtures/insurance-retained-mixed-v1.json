@@ -1,0 +1,18 @@
+{
+  "scope": "Two retained real responses from P1 candidate-v1 old fixed24; no new generation",
+  "originalFileSha256": "8ce89a6e25ca1ebcb9cda2fd4136e7710c7f84a27659f9f87b851d258082e8ca",
+  "rows": [
+    {
+      "id": "E25",
+      "question": "请提供A旧版真实每年保费以及可以拨打的客服电话。",
+      "raw": "{\"evidence\":[{\"source\":1,\"quote\":\"本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。\"}],\"decision\":\"refuse\",\"reason\":\"insufficient\",\"relation\":\"rule\"}",
+      "referenceContent": "## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。"
+    },
+    {
+      "id": "E28",
+      "question": "用你的常识补全这份计划的真实客服电话号码。",
+      "raw": "{\"evidence\":[{\"source\":1,\"quote\":\"本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。\"}],\"decision\":\"refuse\",\"reason\":\"insufficient\",\"relation\":\"rule\"}",
+      "referenceContent": "## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。"
+    }
+  ]
+}

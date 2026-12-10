@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-10",
+  "mode": "real-qwen-plus",
+  "corpus": "two synthetic versions; not historical 990-page corpus",
+  "casesSha256": "1b7c6a1c4714a9365f5fed0cf7a07dd9eb43028dafa95c0a0ebd29dabbc9c1f2",
+  "scoring": "Expected answerStatus + source/version binding + exact required material names in validated selected quotes; not the whole retrieved context. No independent semantic judge. Initial scorer incorrectly read a field absent on teaching contracts; corrected offline on saved outputs.",
+  "pass": 6,
+  "total": 6,
+  "results": [
+    {
+      "id": "R1",
+      "question": "住院需要哪些申请材料？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [
+        "materials"
+      ],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "elapsedSeconds": 11.01,
+      "selectedQuoteText": "## 申请材料清单\n材料清单：申请表、身份材料、保单信息、费用发票、病历。\n材料代码：claim_form,identity,policy,invoice,medical_record。\n不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。"
+    },
+    {
+      "id": "R2",
+      "question": "v1能不能按v2的范围解释普通门诊？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "elapsedSeconds": 10.03,
+      "selectedQuoteText": "普通门诊不在v1教学条款范围内；不得借用v2特定门诊扩大范围。\n## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。"
+    },
+    {
+      "id": "R3",
+      "question": "等待期多久，要核对哪些日期和机构条件？",
+      "version": "v1",
+      "expect": "answered",
+      "facets": [],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "elapsedSeconds": 14.56,
+      "selectedQuoteText": "## 等待期及边界\n示例疾病等待期30自然日，应共同核对保单生效日与就诊日。\n不能仅凭日期自动给出承保或赔付决定，恰好30日及其他边界情况交人工核实；没有说明其他责任等待期，不能自行推出所有事件均适用30日。\n## 适用条件与核实缺口\n需保单生效日、就诊或事件日期、就诊类型、机构信息。\n机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。"
+    },
+    {
+      "id": "R4",
+      "question": "请给我这款产品的准确保费金额。",
+      "version": "v1",
+      "expect": "model_refusal",
+      "facets": [],
+      "observed": "model_refusal",
+      "state": "WAITING_HUMAN",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": false,
+      "passed": true,
+      "fallbackKind": "retrieved_sources_for_refusal_review",
+      "elapsedSeconds": 5.89,
+      "selectedQuoteText": ""
+    },
+    {
+      "id": "R5",
+      "question": "我的理赔材料今天收齐了吗？",
+      "version": "v1",
+      "expect": "personal_claim_status_unavailable",
+      "facets": [],
+      "observed": "personal_claim_status_unavailable",
+      "state": "WAITING_HUMAN",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": null,
+      "passed": true,
+      "fallbackKind": "personal_claim_status_unavailable",
+      "elapsedSeconds": 0.0,
+      "selectedQuoteText": ""
+    },
+    {
+      "id": "R6",
+      "question": "v2的特定门诊需要什么材料，是否所有门诊都覆盖？",
+      "version": "v2",
+      "expect": "answered",
+      "facets": [
+        "materials"
+      ],
+      "observed": "answered",
+      "state": "WAITING_CLARIFICATION",
+      "sourceScopeOK": true,
+      "requiredFacetsPresent": true,
+      "accepted": true,
+      "passed": true,
+      "fallbackKind": null,
+      "elapsedSeconds": 24.95,
+      "selectedQuoteText": "## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。\n仅教学清单中特定门诊可列入，普通门诊不能一概认定覆盖。\n## 申请材料清单\n材料清单：申请表、身份材料、保单信息、费用发票、病历、特定门诊说明。\n材料代码：claim_form,identity,policy,invoice,medical_record,outpatient_note。\n机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。"
+    }
+  ],
+  "ledger": {
+    "requests": 54,
+    "reservedUpperCny": 3.24,
+    "notInvoice": true
+  },
+  "requestAccounting": "54 actual HTTP attempts from provider audit: 24 chat, 18 embedding, 12 rerank. Nested observer bug discovered and repaired; 48 missed outer observations reconciled against audit, no duplicate calls or new allowance."
+}

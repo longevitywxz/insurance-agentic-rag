@@ -1,0 +1,204 @@
+{
+  "capturedBeforeFix": true,
+  "originalLocationSourceSha256": "c04094a4c449a0caa940d55ea17c568109fdc8e3a03900670d4622759a8c2a93",
+  "rows": [
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:identity\n原文：detailed/teach-med-01-v1.md:L5-L6 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 产品与版本\n本文件为构造教学条款，产品TEACH-MED-01，绑定版本v1。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:identity",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L5-L6",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:scope\n原文：detailed/teach-med-01-v1.md:L8-L9 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 责任范围与未覆盖事项\n约定住院医疗是本版本教学范围。普通门诊不在v1教学条款范围内；不得借用v2特定门诊扩大范围。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:scope",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L8-L9",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:conditions\n原文：detailed/teach-med-01-v1.md:L11-L12 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 适用条件与核实缺口\n需保单生效日、就诊或事件日期、就诊类型、机构信息。机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:conditions",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L11-L12",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:boundary\n原文：detailed/teach-med-01-v1.md:L14-L15 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 等待期及边界\n示例疾病等待期30自然日，应共同核对保单生效日与就诊日。不能仅凭日期自动给出承保或赔付决定，恰好30日及其他边界情况交人工核实；没有说明其他责任等待期，不能自行推出所有事件均适用30日。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:boundary",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L14-L15",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:materials\n原文：detailed/teach-med-01-v1.md:L17-L18 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 申请材料清单\n材料清单：申请表、身份材料、保单信息、费用发票、病历。材料代码：claim_form,identity,policy,invoice,medical_record。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:materials",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L17-L18",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:verification\n原文：detailed/teach-med-01-v1.md:L20-L21 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 提交、核验与人工处理\n提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:verification",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L20-L21",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v1 / 版本：v1 / 章节：teach-med-01-v1:changes\n原文：detailed/teach-med-01-v1.md:L23-L24 / 修订：teaching-depth-v1 / SHA256：bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e\n## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+      "expected": {
+        "chapterId": "teach-med-01-v1:changes",
+        "sourceLocation": "原文：detailed/teach-med-01-v1.md:L23-L24",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:identity\n原文：detailed/teach-med-01-v2.md:L5-L6 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 产品与版本\n本文件为构造教学条款，产品TEACH-MED-01，绑定版本v2。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:identity",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L5-L6",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:scope\n原文：detailed/teach-med-01-v2.md:L8-L9 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 责任范围与未覆盖事项\n约定住院医疗是本版本教学范围。仅教学清单中特定门诊可列入，普通门诊不能一概认定覆盖。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:scope",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L8-L9",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:conditions\n原文：detailed/teach-med-01-v2.md:L11-L12 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 适用条件与核实缺口\n需保单生效日、就诊或事件日期、就诊类型、机构信息。机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:conditions",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L11-L12",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:boundary\n原文：detailed/teach-med-01-v2.md:L14-L15 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 等待期及边界\n示例疾病等待期30自然日，应共同核对保单生效日与就诊日。不能仅凭日期自动给出承保或赔付决定，恰好30日及其他边界情况交人工核实；没有说明其他责任等待期，不能自行推出所有事件均适用30日。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:boundary",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L14-L15",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:materials\n原文：detailed/teach-med-01-v2.md:L17-L18 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 申请材料清单\n材料清单：申请表、身份材料、保单信息、费用发票、病历、特定门诊说明。材料代码：claim_form,identity,policy,invoice,medical_record,outpatient_note。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:materials",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L17-L18",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:verification\n原文：detailed/teach-med-01-v2.md:L20-L21 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 提交、核验与人工处理\n提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:verification",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L20-L21",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-med-01-v2 / 版本：v2 / 章节：teach-med-01-v2:changes\n原文：detailed/teach-med-01-v2.md:L23-L24 / 修订：teaching-depth-v1 / SHA256：b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4\n## 版本变化与资料限制\nv1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+      "expected": {
+        "chapterId": "teach-med-01-v2:changes",
+        "sourceLocation": "原文：detailed/teach-med-01-v2.md:L23-L24",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:identity\n原文：detailed/teach-acc-01-v1.md:L5-L6 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 产品与版本\n本文件为构造教学条款，产品TEACH-ACC-01，绑定版本v1。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:identity",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L5-L6",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:scope\n原文：detailed/teach-acc-01-v1.md:L8-L9 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 责任范围与未覆盖事项\n仅演示约定意外医疗咨询。事件是否构成保险意外未由资料确认；不能仅凭用户说“意外”就确认责任，不与医疗A条款混用。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:scope",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L8-L9",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:conditions\n原文：detailed/teach-acc-01-v1.md:L11-L12 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 适用条件与核实缺口\n需保单信息及事件说明。事件性质、除外条件和具体责任仍须人工核实。没有事件经过时先补充，不可推断属于保险意外。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:conditions",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L11-L12",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:boundary\n原文：detailed/teach-acc-01-v1.md:L14-L15 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 事件性质及除外边界\n本教学资料没有列出具体除外条款细目，不能虚构“酒后一定赔”或“所有摔伤都赔”。发生原因、除外条件和赔付金额交人工，不用医疗A的30日疾病等待期推断意外B。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:boundary",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L14-L15",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:materials\n原文：detailed/teach-acc-01-v1.md:L17-L18 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 申请材料清单\n材料清单：身份材料、保单信息、费用发票、病历、事件说明。材料代码：identity,policy,invoice,medical_record,event_statement。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:materials",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L17-L18",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:verification\n原文：detailed/teach-acc-01-v1.md:L20-L21 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 提交、核验与人工处理\n提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:verification",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L20-L21",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：teach-acc-01-v1 / 版本：v1 / 章节：teach-acc-01-v1:changes\n原文：detailed/teach-acc-01-v1.md:L23-L24 / 修订：teaching-depth-v1 / SHA256：63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1\n## 版本变化与资料限制\n意外B当前仅教学v1，没有可用v2，不与医疗A版本比较责任。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+      "expected": {
+        "chapterId": "teach-acc-01-v1:changes",
+        "sourceLocation": "原文：detailed/teach-acc-01-v1.md:L23-L24",
+        "documentRevision": "teaching-depth-v1",
+        "documentHash": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+      }
+    },
+    {
+      "text": "来源：pdf-source / 版本：uploaded-sample / 章节：pdf-source:pdf-1\n原文：normal.pdf / 提取章节：PDF page 1 / 修订：uploaded-pdf-course-v1 / SHA256：aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n## PDF page 1\nTeaching rule.",
+      "expected": {
+        "chapterId": "pdf-source:pdf-1",
+        "sourceLocation": "原文：normal.pdf / 提取章节：PDF page 1",
+        "documentRevision": "uploaded-pdf-course-v1",
+        "documentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  ]
+}

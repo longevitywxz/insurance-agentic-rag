@@ -1,0 +1,14 @@
+{
+  "closed": true,
+  "totalRequests": 78,
+  "reservedUpperCny": 4.68,
+  "notInvoice": true,
+  "breakdown": {
+    "insuranceChat": 24,
+    "insuranceEmbedding": 18,
+    "insuranceRerank": 12,
+    "aftercareChatBefore": 12,
+    "aftercareChatAfter": 12
+  },
+  "accountingNote": "Insurance nested observer initially hid 48 attempts from outer observer. All 54 actual provider audit records reconciled. Nested observer now chains; regression test included. No further live rerun of this accounting fix."
+}

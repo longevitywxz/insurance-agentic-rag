@@ -1,0 +1,406 @@
+{
+  "snapshot_date": "2026-12-10",
+  "files_before_release_changes": [
+    {
+      "file": "app/main.py",
+      "sha256": "41131b9f2df6877795fae2a1397565e378ffa492e8fff4c6e2b17fd533e3c44d"
+    },
+    {
+      "file": "app/web.py",
+      "sha256": "e530bd30be022648f9f7499d9644ef462880f9b0e2e1be307927dfaf4f01b515"
+    },
+    {
+      "file": "app/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "app/api/routes.py",
+      "sha256": "c9f9ab420dc098d291f1d42f7bf53c7abef93282e9161b15c6bb4af444c60e8c"
+    },
+    {
+      "file": "app/business/collaboration.py",
+      "sha256": "10cd739602fa73ccfeaff2e3ed5e7b84ba7bda18e953bc682061897ef3e0bea6"
+    },
+    {
+      "file": "app/business/database.py",
+      "sha256": "316f874350d99350924e1c79a6c65402d9677e690a15f846f9b2e6a9b721d51a"
+    },
+    {
+      "file": "app/business/digital.py",
+      "sha256": "67e9ddfc764daf233368baf61fea86f6c5d43d08c2084ef10f88c4c92e9b11be"
+    },
+    {
+      "file": "app/business/digital_dataset.py",
+      "sha256": "4e601ca92e526dbfc8dc8beea5b9fc98b32a4fb32bde1fdab431b064e82796d5"
+    },
+    {
+      "file": "app/business/insurance.py",
+      "sha256": "fd3b2fc73c581db1b9569e8a3e5b450f7a4e8fbebe9503d4b5d885c855a75531"
+    },
+    {
+      "file": "app/business/insurance_agent.py",
+      "sha256": "788d1d9426723747002c807e86f93eb7f5c915fdf49641e903db65bc2681c382"
+    },
+    {
+      "file": "app/business/insurance_agent_bridge.py",
+      "sha256": "b030dea2b92029736869148bfab91ce6ca5e6f5d6ea9db830476374f7e703826"
+    },
+    {
+      "file": "app/business/insurance_agent_usage.py",
+      "sha256": "a4aaccdce0d6be5585de9fa7a42ff05b13ceebc52e1c586e4aa2f169ee32ac73"
+    },
+    {
+      "file": "app/business/insurance_chat.py",
+      "sha256": "8b3baf49e39fc58b0f0a89fc708f309de724f09881b9496fd55165af45917d5b"
+    },
+    {
+      "file": "app/business/insurance_checkpoint.py",
+      "sha256": "80ff84edb9df99c1ea12f5972ce2d4127b9478fdcac93c13e19df0476dad5169"
+    },
+    {
+      "file": "app/business/insurance_collaboration_graph.py",
+      "sha256": "43ed047e003c95ec352f242af4a87dd34195ebeac88a25b6e48e94f2e3befc3f"
+    },
+    {
+      "file": "app/business/insurance_corpus.py",
+      "sha256": "ef41ff9709cc7a4189c211226a2075cfd1abf6556950d15c2826dd24e5fca9da"
+    },
+    {
+      "file": "app/business/insurance_evidence_policy.py",
+      "sha256": "6ec729f35eb9c0b8378a749657a5f8b7e707a15d5f6ee826cbbcfb1ea9a18ac5"
+    },
+    {
+      "file": "app/business/insurance_evidence_structure.py",
+      "sha256": "bc5bfc5902713069ad4ef068296356d9139cc14c02ed6dda1306b30e3ba0eb22"
+    },
+    {
+      "file": "app/business/insurance_model_view.py",
+      "sha256": "31b5b09d7e48fce8336a4e0225e184e7054c2f52888cd0c4a862e47293698999"
+    },
+    {
+      "file": "app/business/insurance_parent_child.py",
+      "sha256": "6664193d0cf4441d95f1bc2b92a8990de6d95cac3744c1a4b3ec18d703c32015"
+    },
+    {
+      "file": "app/business/insurance_pdf.py",
+      "sha256": "e97d295bfe6a376678fea66895391da5e1df6b4288481c58180a4f22f8599cce"
+    },
+    {
+      "file": "app/business/insurance_question.py",
+      "sha256": "d32559ca72fee95dd97bd360f8618fd9766c173abe747f5f2858575d38a2d4a1"
+    },
+    {
+      "file": "app/business/insurance_retrieval.py",
+      "sha256": "0cf21a7106e780148af8c3896186543040e01ed83d5f082c918033780c92f122"
+    },
+    {
+      "file": "app/business/insurance_review.py",
+      "sha256": "dc8ca851cb00140517ef0e3bcf7b74159ace044b7a1f191ee22e234840b3c8d4"
+    },
+    {
+      "file": "app/business/insurance_sections.py",
+      "sha256": "cf1daed2000b9005dc1879070ce1bf7c952e1dcec053763bd1b744f4d1082636"
+    },
+    {
+      "file": "app/business/insurance_stream.py",
+      "sha256": "cf087f2c1c32fed2583cf9f5bc9e183784123606c93413339ce0638fc4934055"
+    },
+    {
+      "file": "app/business/lifecycle.py",
+      "sha256": "28856a510e271c1849ccf5551b09ee89dda9444b0a118f521540f4327e2b55e0"
+    },
+    {
+      "file": "app/business/policy.py",
+      "sha256": "7db1c7b4638c237dc57144a44301d2f14398763d62bd3714b6173726408089c0"
+    },
+    {
+      "file": "app/business/product_service.py",
+      "sha256": "86753c93611b619bea6d930a124cdb77324c679a74cdec70397533b024b72bb3"
+    },
+    {
+      "file": "app/business/routes.py",
+      "sha256": "e68fc7aa91afd48489dda702d8fad28702d80c8b80f67e394222f3960f6b1307"
+    },
+    {
+      "file": "app/business/schemas.py",
+      "sha256": "1d4d623ae9a1ec9b9077fe38c83e9643e4a95792c33bfcdbc1bbad0b06a568e4"
+    },
+    {
+      "file": "app/business/security.py",
+      "sha256": "b0de5b17fca6af812810487ed47cde50f610896c0ca994f0f3c8fe522d748f39"
+    },
+    {
+      "file": "app/business/web_sources.py",
+      "sha256": "fb6c5da05f8f07dc117f25527ac92469f417675017f2b0057a6b1ab54f5d8c50"
+    },
+    {
+      "file": "app/business/__init__.py",
+      "sha256": "f0f533879398468baa0d95841bd46b23bf0792f3863b0e7e7a94115f7751f894"
+    },
+    {
+      "file": "app/core/config.py",
+      "sha256": "29fa6b9eecfa453d69807335cf170aa0b9005235c538503b5caa9af744e7ed5f"
+    },
+    {
+      "file": "app/data/digital-after-sales-contract.json",
+      "sha256": "006649aa6a6176f67a4eec4dc450dca9f96d7273548312b995d32c2fc8984164"
+    },
+    {
+      "file": "app/data/rag-acceptance-20261122.json",
+      "sha256": "30d2ef00765ffaa22c5c27e2a80cddb0603254cb173761bb1aeeee5cad656e76"
+    },
+    {
+      "file": "app/data/rag-learning-set.json",
+      "sha256": "8d8fc2078d4f1724d1a364bf2bdd511675d8dad4f51c5e1d6c25d65504c698ff"
+    },
+    {
+      "file": "app/models/schemas.py",
+      "sha256": "545ce18b0590545f33f56de19ff53591495f7561e1d86d8cfd66aef3907434d2"
+    },
+    {
+      "file": "app/services/agent_engine.py",
+      "sha256": "89423ffbfaec102802879b0ab52e2ad32ea8f1ad0a418825097438de22c437d9"
+    },
+    {
+      "file": "app/services/answer_contract.py",
+      "sha256": "2b50664e91b5415385085c615f047b08b44b856c1772fe5d3e7054e1aa0689dc"
+    },
+    {
+      "file": "app/services/digital_scoring.py",
+      "sha256": "0a08ad9897afaf35bea6c8ef7f710114c7ea9c44b72e62ff078ac21b9d280fe8"
+    },
+    {
+      "file": "app/services/embedding.py",
+      "sha256": "3044d0f19f3030bff9419092397440abe9e1d4ccbc732aba6fb1aaeb14037018"
+    },
+    {
+      "file": "app/services/evaluation.py",
+      "sha256": "f6858ae13ce099a962b11901a2ef1f90946ff6b5b3eb40602a1de34983d1d518"
+    },
+    {
+      "file": "app/services/evidence_gate.py",
+      "sha256": "ef33fdf417128f41e66bc6c0a7c506542c2e9af5d83854fceb9a44a1fc141659"
+    },
+    {
+      "file": "app/services/index_store.py",
+      "sha256": "2ce756511dbb901ac7f3217b39416e07abc81abfd063defb3884a6d659ae5850"
+    },
+    {
+      "file": "app/services/json_storage.py",
+      "sha256": "a8066f78370337873ee3ee6bb27bc2b775b1a4005dc9bcb9d2bd20f95c6ac915"
+    },
+    {
+      "file": "app/services/local_models.py",
+      "sha256": "b95c331db28348c90948de88de50e9d7ff4307d81b2c0cefb1e3d1cdd51f2970"
+    },
+    {
+      "file": "app/services/milvus_store.py",
+      "sha256": "81db76f93d29287a6a6c7cbc8c9953a74279afc067289efb9136390f12be7050"
+    },
+    {
+      "file": "app/services/pdf_layout.py",
+      "sha256": "20c398de2d7d81b61ed83fa4c321343606e546cfa074a9ff3feed0734242e250"
+    },
+    {
+      "file": "app/services/preflight.py",
+      "sha256": "a7ee87e140e32e7ebe03abcfe744e1a0cd67027cd86f8c366fbd3c715a402e1f"
+    },
+    {
+      "file": "app/services/providers.py",
+      "sha256": "89c9fbc54cb4ed2315103e418c968eb81db3ae1b98b2eb32671123280b9d90d0"
+    },
+    {
+      "file": "app/services/public_web.py",
+      "sha256": "81b1993563682cd586c4687ade8b3985bca94fe1840c68058f69a5cc9730f9f5"
+    },
+    {
+      "file": "app/services/rag_engine.py",
+      "sha256": "002e62ae5c6d5326eca220c382edf708c20260151fc6c10db2a5c6a0a38d42aa"
+    },
+    {
+      "file": "app/services/regression.py",
+      "sha256": "f6b7e57a10bb5c935386b0c0c069332ef5552de755991f8f89fb13978180a4da"
+    },
+    {
+      "file": "app/services/review_support.py",
+      "sha256": "0a7ed61076a4f1d62fc0d8985b10dcb5cbd0e344357ca0864f463b77cf9cddf9"
+    },
+    {
+      "file": "app/services/text_processing.py",
+      "sha256": "9824d570c1b2c67dbac50f6519711467bc5910579072fd2d193f74c5c437d0ac"
+    },
+    {
+      "file": "tests/evidence_paths.py",
+      "sha256": "c10b7504e64a177049134b1e00a6d5044bb6583e8d3be2261068bc6a93875c6d"
+    },
+    {
+      "file": "tests/sse_transport_fixture.py",
+      "sha256": "c0c571521487b72f2019b8e5a8509933008625e3000768e4961423449a136626"
+    },
+    {
+      "file": "tests/test_agent_provider_policy.py",
+      "sha256": "188479d875b5ea581eb0de220377eda184638448bb66748f139490027e5b6c49"
+    },
+    {
+      "file": "tests/test_answer_contract_layout.py",
+      "sha256": "61f0ab76308e202623a1907e4e433c7db15a96f5a63d4413e18afe27e0159a6b"
+    },
+    {
+      "file": "tests/test_answer_contract_rule_boundaries.py",
+      "sha256": "d562629e4d5361e6b7f737398b3c0562ffc2097fae4dd274efaf1e1848546e88"
+    },
+    {
+      "file": "tests/test_answer_contract_units.py",
+      "sha256": "eb8c78bca17a5854f243409c74cc68c849f2dd8d7a03c26e78c0d28e1a0dcbbd"
+    },
+    {
+      "file": "tests/test_answer_contract_unit_duplicates.py",
+      "sha256": "a34dceba464f15d54bc3ce94c9f1428d36be0d375227253ab025c35139278dfc"
+    },
+    {
+      "file": "tests/test_answer_selector_codec.py",
+      "sha256": "5eb10aa907dcc55e80436b2e4e03c4505a8945290cfdfcc1ce22eada78e2da8f"
+    },
+    {
+      "file": "tests/test_answer_waiting_focus.py",
+      "sha256": "8f8e4ad19cb9fd597e5aad7600d9dd444b355db1991778cb726b8d01e9cf37da"
+    },
+    {
+      "file": "tests/test_business.py",
+      "sha256": "d40a52bcf6e0c6ca200dc60e6e8f36e324ff61f1503ed27b04ee953a6c8c24c3"
+    },
+    {
+      "file": "tests/test_insurance_agent.py",
+      "sha256": "f38df201af1cf146859d312c224f8593cd1fca243482a710fb14d7bc66b9c1cc"
+    },
+    {
+      "file": "tests/test_insurance_collaboration.py",
+      "sha256": "b2673dd391edae9e06fc6ce0bd1d685a9b28064886788b33f09e47fac22c7e6f"
+    },
+    {
+      "file": "tests/test_insurance_discovery.py",
+      "sha256": "d7f7e791dfed9a11a019eb5ce0dd43aecb4a5ba85a80a50610356a4458165a0a"
+    },
+    {
+      "file": "tests/test_insurance_evaluation_harness.py",
+      "sha256": "9de0ac65ead3d26de2505bd85083b35fd4f40b058dab44ae9a9ccbaf8b92a4d9"
+    },
+    {
+      "file": "tests/test_insurance_evidence_policy.py",
+      "sha256": "492c3240c5e5d06a57f14dba3b9cfc813573a84e5a1d7daa4886db932796e22a"
+    },
+    {
+      "file": "tests/test_insurance_evidence_structure.py",
+      "sha256": "be5ca3fd38f5e37ad5066ec7dc595cd703c8d7d73166df8da5382cec32deb710"
+    },
+    {
+      "file": "tests/test_insurance_heading_layout.py",
+      "sha256": "c82fb398899daea45de209c5e50d0d96d6d4b59550f713f5cda9e57c38863183"
+    },
+    {
+      "file": "tests/test_insurance_material_retrieval.py",
+      "sha256": "f5a88dc9617e9730640efa8295762f3139551c22abc41d2806f22d1103907b04"
+    },
+    {
+      "file": "tests/test_insurance_model_prompt.py",
+      "sha256": "908732495e9b14a719679b2e4e2717cf12f8590f38d61d14e694fa2ffc72f084"
+    },
+    {
+      "file": "tests/test_insurance_model_view.py",
+      "sha256": "9db8f5ad243553fde7197eba292c902ef7578c5cf4caf9fd86841ca32d371ef6"
+    },
+    {
+      "file": "tests/test_insurance_parent_child.py",
+      "sha256": "4fd8b22dca3d446ecdaee2df209b45d923a51d7fe7c3a0d861fb2948f8d4f87a"
+    },
+    {
+      "file": "tests/test_insurance_pdf.py",
+      "sha256": "7deb43e3e891dd63480b1b5b1ae125cd7222ff99229a8d56d295d175a26f44e2"
+    },
+    {
+      "file": "tests/test_insurance_question_plan.py",
+      "sha256": "b58e78e681e013cf68bb7f169ccd70f9b2c468089ef1423dc08d40f5278d0b99"
+    },
+    {
+      "file": "tests/test_insurance_review_tool_protocol.py",
+      "sha256": "727ed7dcd6c4ae5373cc2d207a81233e09364a1badc48874fa2ed75d1467240f"
+    },
+    {
+      "file": "tests/test_insurance_revision_tool_choice.py",
+      "sha256": "6d3c582858d1d199c01d4951c01357df2f50640561cd068d47ad79bdcfc74d59"
+    },
+    {
+      "file": "tests/test_insurance_sections.py",
+      "sha256": "b3044414f1fba266b8ea1e4a1186d758a25192a8dedf3a1c8d0cb80808783dcc"
+    },
+    {
+      "file": "tests/test_insurance_source_metadata.py",
+      "sha256": "22c333971181447826653a7f46c176f879d181e3846beb007274b8c838e7ef9a"
+    },
+    {
+      "file": "tests/test_insurance_stream.py",
+      "sha256": "e4eded1a12c3a469ab94693806b98eb00f7d0664d0fa85de71a9a61b1f491ba1"
+    },
+    {
+      "file": "tests/test_insurance_structured_retrieval.py",
+      "sha256": "8a476711d4dc27f1b3a0758f2896d5d16f6796cb8de79e688e7871cb5a5a78fb"
+    },
+    {
+      "file": "tests/test_insurance_supported_roles.py",
+      "sha256": "f1b0e0b6c6d214d003b0213855e95ab1fb9244119734f0417def327456e45041"
+    },
+    {
+      "file": "tests/test_insurance_unit_prompt.py",
+      "sha256": "538c4be73159eed386f195589fe5eedb606212e0539cd58c626ad893efd9c956"
+    },
+    {
+      "file": "tests/test_pdf_layout.py",
+      "sha256": "fabb970029e7b92706a92855ce8d15a07542829aac7bb00ea1cd10e9d4c746fa"
+    },
+    {
+      "file": "tests/test_provider_envelope.py",
+      "sha256": "b5d04b725d52a0d82fe777f6579bab9361d2305093fd061cd0c322c4af5c437e"
+    },
+    {
+      "file": "tests/fixtures/insurance-location-before-metadatafix.json",
+      "sha256": "2fedefeee575413a9eec8d5e4dc02daf32379673ca7303007c1000877076173a"
+    },
+    {
+      "file": "tests/fixtures/insurance-retained-mixed-v1.json",
+      "sha256": "41c83686ede4329ced9bceee9e792b4b48cb67d590b5ed79404b803786f136c5"
+    },
+    {
+      "file": "tests/fixtures/insurance_review_responsibility.json",
+      "sha256": "13dd34f08f7a0adcb26be89d92f1e8a5d2e390c8a2ebacdca1532312992f2766"
+    },
+    {
+      "file": "data/insurance/shared-contract.json",
+      "sha256": "1bb4ccf90d6dfbed98ae6055c7c0c3757b04c41fc7bdfd224d194fc3687f05b6"
+    },
+    {
+      "file": "data/insurance/detailed/manifest.json",
+      "sha256": "cf7c7958fb98d5f85c30df9b5e914cb217870da57e44b39a8e2e46cc3e57d90c"
+    },
+    {
+      "file": "data/insurance/detailed/teach-acc-01-v1.md",
+      "sha256": "63f2013a8d3200367b11f809a4f494e4662d4c356c2ec785d8458190420b3ee1"
+    },
+    {
+      "file": "data/insurance/detailed/teach-med-01-v1.md",
+      "sha256": "bf3904dc049374bcbf6fde98e7ed39c66818e51c48d02858ff70acbdfab7284e"
+    },
+    {
+      "file": "data/insurance/detailed/teach-med-01-v2.md",
+      "sha256": "b3c9d9596da5d2da9345bc54db39530a541f109f579d0a833829fb9c7c7964f4"
+    }
+  ],
+  "excluded": [
+    "credentials",
+    "databases",
+    "raw model logs",
+    "course implementation",
+    "course UI",
+    "commercial PDFs",
+    "old git history"
+  ]
+}

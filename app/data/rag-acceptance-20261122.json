@@ -1,0 +1,148 @@
+{
+  "name": "独立困难教学验收集",
+  "role": "held-out-acceptance",
+  "synthetic": true,
+  "tuningAllowed": false,
+  "documents": [
+    {
+      "filename": "退款政策2026.md",
+      "content": "仅未拆封且签收7天内的商品可申请退款。已拆封商品不支持无理由退款。退款须提供订单号和原支付凭证。"
+    },
+    {
+      "filename": "退款补充说明.md",
+      "content": "收到退货并验收通过后，退款于5个工作日内原路退回；提交申请不等于验收通过。"
+    },
+    {
+      "filename": "历史政策2024.md",
+      "content": "【历史归档，不适用于2026订单】2024年订单退货期限为签收15天。"
+    },
+    {
+      "filename": "配送条件.md",
+      "content": "普通区域满199元免运费；偏远区域不参加免运费活动，无论订单金额多少。"
+    },
+    {
+      "filename": "政策冲突A.md",
+      "content": "试运行期间同一批次设备质保期为12个月，本文件未提供优先级或发布日期。"
+    },
+    {
+      "filename": "政策冲突B.md",
+      "content": "试运行期间同一批次设备质保期为24个月，本文件未提供优先级或发布日期。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "accept-1",
+      "question": "2026年已拆封但签收只有2天的商品能无理由退款吗？",
+      "answer": "不能，已拆封不支持。",
+      "evidence": [
+        {
+          "filename": "退款政策2026.md",
+          "quote": "仅未拆封且签收7天内的商品可申请退款。已拆封商品不支持无理由退款。退款须提供订单号和原支付凭证。"
+        }
+      ],
+      "unanswerable": false,
+      "category": "opposite-condition"
+    },
+    {
+      "id": "accept-2",
+      "question": "2026年签收10天的未拆封商品还能按7天无理由政策退款吗？",
+      "answer": "不能，超出7天。",
+      "evidence": [
+        {
+          "filename": "退款政策2026.md",
+          "quote": "仅未拆封且签收7天内的商品可申请退款。已拆封商品不支持无理由退款。退款须提供订单号和原支付凭证。"
+        }
+      ],
+      "unanswerable": false,
+      "category": "temporal-condition"
+    },
+    {
+      "id": "accept-3",
+      "question": "偏远区域订单500元能免运费吗？",
+      "answer": "不能，偏远区域不参加免运费。",
+      "evidence": [
+        {
+          "filename": "配送条件.md",
+          "quote": "普通区域满199元免运费；偏远区域不参加免运费活动，无论订单金额多少。"
+        }
+      ],
+      "unanswerable": false,
+      "category": "opposite-condition"
+    },
+    {
+      "id": "accept-4",
+      "question": "申请退款时需要什么，申请后就一定5个工作日到账吗？",
+      "answer": "需要订单号和原支付凭证；须退货验收通过后才开始5个工作日。",
+      "evidence": [
+        {
+          "filename": "退款政策2026.md",
+          "quote": "仅未拆封且签收7天内的商品可申请退款。已拆封商品不支持无理由退款。退款须提供订单号和原支付凭证。"
+        },
+        {
+          "filename": "退款补充说明.md",
+          "quote": "收到退货并验收通过后，退款于5个工作日内原路退回；提交申请不等于验收通过。"
+        }
+      ],
+      "unanswerable": false,
+      "category": "multi-evidence"
+    },
+    {
+      "id": "accept-5",
+      "question": "2026年订单能沿用15天退货期限吗？",
+      "answer": "不能，15天仅限2024历史订单。",
+      "evidence": [
+        {
+          "filename": "退款政策2026.md",
+          "quote": "仅未拆封且签收7天内的商品可申请退款。已拆封商品不支持无理由退款。退款须提供订单号和原支付凭证。"
+        },
+        {
+          "filename": "历史政策2024.md",
+          "quote": "【历史归档，不适用于2026订单】2024年订单退货期限为签收15天。"
+        }
+      ],
+      "unanswerable": false,
+      "category": "outdated-evidence"
+    },
+    {
+      "id": "accept-6",
+      "question": "退款5个工作日到账中遇到法定节假日如何计算？",
+      "answer": "依据不足，无法确定。",
+      "evidence": [],
+      "unanswerable": true,
+      "category": "hard-unanswerable"
+    },
+    {
+      "id": "accept-7",
+      "question": "没有订单号能用手机号码申请退款吗？",
+      "answer": "依据不足，无法确定。",
+      "evidence": [],
+      "unanswerable": true,
+      "category": "hard-unanswerable"
+    },
+    {
+      "id": "accept-8",
+      "question": "退款跨境汇款手续费是多少？",
+      "answer": "依据不足，无法确定。",
+      "evidence": [],
+      "unanswerable": true,
+      "category": "hard-unanswerable"
+    },
+    {
+      "id": "accept-9",
+      "question": "偏远区域配送费用的具体金额是多少？",
+      "answer": "依据不足，无法确定。",
+      "evidence": [],
+      "unanswerable": true,
+      "category": "hard-unanswerable"
+    },
+    {
+      "id": "accept-10",
+      "question": "这批试运行设备的质保期究竟是12个月还是24个月？",
+      "answer": "两份资料冲突且无优先级，无法确定。",
+      "evidence": [],
+      "unanswerable": true,
+      "category": "conflict-unanswerable"
+    }
+  ],
+  "notes": "与原50题开发教学集分离。不得据此调参后继续声称独立验收；所有条款均为虚构。冲突负例的支持性需人核对两份文件。"
+}

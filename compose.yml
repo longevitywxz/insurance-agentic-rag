@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    environment:
+      RAG_MODE: "offline"
+      APP_JWT_SECRET: "${APP_JWT_SECRET:?Set a random APP_JWT_SECRET}"
+      DATABASE_URL: "sqlite:////srv/app/data/app.sqlite"
+    volumes:
+      - app-data:/srv/app/data
+      - app-storage:/srv/app/storage
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    restart: unless-stopped
+  web:
+    build: frontend
+    ports: ["127.0.0.1:5173:80"]
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  app-data:
+  app-storage:

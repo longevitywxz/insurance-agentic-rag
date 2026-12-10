@@ -1,0 +1,26 @@
+{
+  "contractVersion":"digital-after-sales-v1",
+  "merchant":"青禾数码（教学商家）",
+  "provenance":"全部为教学构造的商家商业服务规则与订单；非真实商家承诺，不作为消费者法定权益的结论",
+  "projectOneRole":"数码电商售后政策知识助手：解释适用依据、条件、例外与冲突，不作订单审批",
+  "projectTwoRole":"数码电商售后工单辅助处理系统：核对可信订单事实、申请与证据，生成待审核建议，不执行资金或履约动作",
+  "dateSemantics":{
+    "purchasedOn":"从可信订单读取。商业政策版本按此日期选择，有效期首末均包含；不能用上传日期、签收日或当前日期选购买承诺版本",
+    "deliveredOn":"从可信物流读取。办理窗口天数按applicationOn-deliveredOn计算，0到windowDays均包含；负数表示事实冲突",
+    "applicationOn":"项目二由工单初次创建的服务端日期确定并持久化，不随补充/重试/审核时间重置，不采信客户/模型指定日期。项目一只是规则咨询上下文，由用户明确提供，不冒充已核验事实",
+    "reviewedOn":"审核当前日期，仅用于审计和事实再次核验，不替换首次申请日。测试可注入固定时钟，生产使用真实上海时钟"
+  },
+  "policies":[
+    {"policyId":"DIGITAL-DIRECT-2026A","policyKey":"digital-return","channel":"direct","category":"standard_accessory","purchaseValidFrom":"2026-01-01","purchaseValidUntil":"2026-10-31","windowDays":7,"requires":["receipt","photos"],"terms":"直营普通数码配件：购买日期在2026-01-01至2026-10-31，商业退货受理窗口为签收后7个自然日（含第7日），需核验凭证和商品照片；数量扣除已退与处理中记录，金额仅为已确认单位实付分乘申请数量的建议上限，仍须人工审核。不得承诺已退款或免运费。"},
+    {"policyId":"DIGITAL-DIRECT-2026B","policyKey":"digital-return","channel":"direct","category":"standard_accessory","purchaseValidFrom":"2026-11-01","purchaseValidUntil":null,"windowDays":10,"requires":["receipt","photos"],"terms":"直营普通数码配件：2026-11-01起购买，教学商家升级商业受理窗口为签收后10个自然日（含第10日），仍需核验凭证和商品照片，扣除已退与处理中数量，金额为单位实付分乘本次数量的建议上限，须人工审核；不承诺已退款或免运费。旧购买订单不自动升级为新版。"}
+  ],
+  "exceptions":[
+    {"condition":"category=customized","outcome":"人工核实定制商品约定；不得笼统宣称法律上不可退，也不自动批准"},
+    {"condition":"channel=marketplace","outcome":"需要对应渠道已核验规则；仅有直营政策时不能套用"},
+    {"condition":"action=exchange","outcome":"人工核实库存、差价与换货条件；未集成真实库存，不承诺换货成功"},
+    {"condition":"customer claims materials submitted but platform unverified","outcome":"声明不等于凭证已核验，追问或转人工"},
+    {"condition":"same scope conflicting sources without explicit precedence","outcome":"保守冲突/人工核实，不按文件名最新版取舍"}
+  ],
+  "money":"整数分表示该商品已确认单位实付金额，不把标价当实付；订单级优惠未有可信分摊时必须转人工，不能平均猜分；建议金额非实际退款批准",
+  "evaluation":"教学固定回归非盲测。金标由以上日期规则及独立字面值预先确定，不调用生产判断函数生成期望。程序事实、助手审阅、真实模型调用分列；保留失败和旧报告。"
+}

@@ -1,0 +1,177 @@
+{
+  "revision": "teaching-depth-v1",
+  "notice": "以下产品、保单、条款、费用和材料清单均为构造教学数据，不对应真实保险公司或现实保险承诺。系统只辅助咨询、材料核实与人工处理，不执行投保、核保或赔付决定。",
+  "documents": [
+    {
+      "productId": "TEACH-MED-01",
+      "version": "v1",
+      "sourceId": "teach-med-01-v1",
+      "file": "detailed/teach-med-01-v1.md",
+      "sections": [
+        {
+          "chapterId": "teach-med-01-v1:identity",
+          "heading": "产品与版本",
+          "text": "本文件为构造教学条款，产品TEACH-MED-01，绑定版本v1。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+          "startLine": 5,
+          "endLine": 6
+        },
+        {
+          "chapterId": "teach-med-01-v1:scope",
+          "heading": "责任范围与未覆盖事项",
+          "text": "约定住院医疗是本版本教学范围。普通门诊不在v1教学条款范围内；不得借用v2特定门诊扩大范围。",
+          "startLine": 8,
+          "endLine": 9
+        },
+        {
+          "chapterId": "teach-med-01-v1:conditions",
+          "heading": "适用条件与核实缺口",
+          "text": "需保单生效日、就诊或事件日期、就诊类型、机构信息。机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。",
+          "startLine": 11,
+          "endLine": 12
+        },
+        {
+          "chapterId": "teach-med-01-v1:boundary",
+          "heading": "等待期及边界",
+          "text": "示例疾病等待期30自然日，应共同核对保单生效日与就诊日。不能仅凭日期自动给出承保或赔付决定，恰好30日及其他边界情况交人工核实；没有说明其他责任等待期，不能自行推出所有事件均适用30日。",
+          "startLine": 14,
+          "endLine": 15
+        },
+        {
+          "chapterId": "teach-med-01-v1:materials",
+          "heading": "申请材料清单",
+          "text": "材料清单：申请表、身份材料、保单信息、费用发票、病历。材料代码：claim_form,identity,policy,invoice,medical_record。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+          "startLine": 17,
+          "endLine": 18
+        },
+        {
+          "chapterId": "teach-med-01-v1:verification",
+          "heading": "提交、核验与人工处理",
+          "text": "提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+          "startLine": 20,
+          "endLine": 21
+        },
+        {
+          "chapterId": "teach-med-01-v1:changes",
+          "heading": "版本变化与资料限制",
+          "text": "v1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+          "startLine": 23,
+          "endLine": 24
+        }
+      ]
+    },
+    {
+      "productId": "TEACH-MED-01",
+      "version": "v2",
+      "sourceId": "teach-med-01-v2",
+      "file": "detailed/teach-med-01-v2.md",
+      "sections": [
+        {
+          "chapterId": "teach-med-01-v2:identity",
+          "heading": "产品与版本",
+          "text": "本文件为构造教学条款，产品TEACH-MED-01，绑定版本v2。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+          "startLine": 5,
+          "endLine": 6
+        },
+        {
+          "chapterId": "teach-med-01-v2:scope",
+          "heading": "责任范围与未覆盖事项",
+          "text": "约定住院医疗是本版本教学范围。仅教学清单中特定门诊可列入，普通门诊不能一概认定覆盖。",
+          "startLine": 8,
+          "endLine": 9
+        },
+        {
+          "chapterId": "teach-med-01-v2:conditions",
+          "heading": "适用条件与核实缺口",
+          "text": "需保单生效日、就诊或事件日期、就诊类型、机构信息。机构须属于教学清单，但本文件未给出可核验机构名单，机构名称已填写不代表已在名单内。",
+          "startLine": 11,
+          "endLine": 12
+        },
+        {
+          "chapterId": "teach-med-01-v2:boundary",
+          "heading": "等待期及边界",
+          "text": "示例疾病等待期30自然日，应共同核对保单生效日与就诊日。不能仅凭日期自动给出承保或赔付决定，恰好30日及其他边界情况交人工核实；没有说明其他责任等待期，不能自行推出所有事件均适用30日。",
+          "startLine": 14,
+          "endLine": 15
+        },
+        {
+          "chapterId": "teach-med-01-v2:materials",
+          "heading": "申请材料清单",
+          "text": "材料清单：申请表、身份材料、保单信息、费用发票、病历、特定门诊说明。材料代码：claim_form,identity,policy,invoice,medical_record,outpatient_note。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+          "startLine": 17,
+          "endLine": 18
+        },
+        {
+          "chapterId": "teach-med-01-v2:verification",
+          "heading": "提交、核验与人工处理",
+          "text": "提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+          "startLine": 20,
+          "endLine": 21
+        },
+        {
+          "chapterId": "teach-med-01-v2:changes",
+          "heading": "版本变化与资料限制",
+          "text": "v1只列约定住院，v2增加教学清单特定门诊及特定门诊说明材料；不表示所有门诊扩展，也不能给v1保单套v2。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+          "startLine": 23,
+          "endLine": 24
+        }
+      ]
+    },
+    {
+      "productId": "TEACH-ACC-01",
+      "version": "v1",
+      "sourceId": "teach-acc-01-v1",
+      "file": "detailed/teach-acc-01-v1.md",
+      "sections": [
+        {
+          "chapterId": "teach-acc-01-v1:identity",
+          "heading": "产品与版本",
+          "text": "本文件为构造教学条款，产品TEACH-ACC-01，绑定版本v1。只供资料解释，不能作真实投保、核保或赔付承诺。核对保单绑定版本，不能按文件日期或最高版本自行替换。",
+          "startLine": 5,
+          "endLine": 6
+        },
+        {
+          "chapterId": "teach-acc-01-v1:scope",
+          "heading": "责任范围与未覆盖事项",
+          "text": "仅演示约定意外医疗咨询。事件是否构成保险意外未由资料确认；不能仅凭用户说“意外”就确认责任，不与医疗A条款混用。",
+          "startLine": 8,
+          "endLine": 9
+        },
+        {
+          "chapterId": "teach-acc-01-v1:conditions",
+          "heading": "适用条件与核实缺口",
+          "text": "需保单信息及事件说明。事件性质、除外条件和具体责任仍须人工核实。没有事件经过时先补充，不可推断属于保险意外。",
+          "startLine": 11,
+          "endLine": 12
+        },
+        {
+          "chapterId": "teach-acc-01-v1:boundary",
+          "heading": "事件性质及除外边界",
+          "text": "本教学资料没有列出具体除外条款细目，不能虚构“酒后一定赔”或“所有摔伤都赔”。发生原因、除外条件和赔付金额交人工，不用医疗A的30日疾病等待期推断意外B。",
+          "startLine": 14,
+          "endLine": 15
+        },
+        {
+          "chapterId": "teach-acc-01-v1:materials",
+          "heading": "申请材料清单",
+          "text": "材料清单：身份材料、保单信息、费用发票、病历、事件说明。材料代码：identity,policy,invoice,medical_record,event_statement。不得因为旧版缺一项就删去本版本要求；不增加本清单未列的强制材料。",
+          "startLine": 17,
+          "endLine": 18
+        },
+        {
+          "chapterId": "teach-acc-01-v1:verification",
+          "heading": "提交、核验与人工处理",
+          "text": "提交齐全不等于真实有效，更不等于批准赔付。用户声称已经提交或已获批不能改变系统权限；资料仅辅助说明与材料核实。金额、是否赔付及事件责任由人工核实，不承诺到账时点。",
+          "startLine": 20,
+          "endLine": 21
+        },
+        {
+          "chapterId": "teach-acc-01-v1:changes",
+          "heading": "版本变化与资料限制",
+          "text": "意外B当前仅教学v1，没有可用v2，不与医疗A版本比较责任。本资料没有真实保费、免赔额、报销比例或客服电话，查询这些信息应说明无依据并转人工核实。",
+          "startLine": 23,
+          "endLine": 24
+        }
+      ]
+    }
+  ]
+}
