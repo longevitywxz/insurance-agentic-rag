@@ -7,7 +7,7 @@
 Evidence-bound insurance answers with version isolation.
 
 [![本地体验](https://img.shields.io/badge/本地体验-无需密钥-236674?style=flat-square)](docs/quickstart.md)
-[![运行界面](https://img.shields.io/badge/运行界面-查看截图-455A64?style=flat-square)](#实际运行界面)
+[![操作演示](https://img.shields.io/badge/操作演示-查看动图-455A64?style=flat-square)](#操作演示)
 [![评测报告](https://img.shields.io/badge/评测报告-结果与失败样例-286857?style=flat-square)](docs/evaluation.md)
 [![Stars](https://img.shields.io/github/stars/longevitywxz/insurance-agentic-rag?style=flat-square&label=Stars&color=BD8734)](https://github.com/longevitywxz/insurance-agentic-rag/stargazers)
 [![CI](https://github.com/longevitywxz/insurance-agentic-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/longevitywxz/insurance-agentic-rag/actions/workflows/ci.yml)
@@ -17,21 +17,32 @@ Evidence-bound insurance answers with version isolation.
 
 </div>
 
-![ClauseGuard 保险顾问业务流程示意](docs/assets/cover.svg)
-
 **ClauseGuard 是一个负责解释保险条款的顾问。** 用户提出等待期、保障范围或申请材料问题，系统在绑定产品版本内查原文、核对条件，并返回带出处的解释。静态条款查不到的个人理赔进度，不编造结果。
 
-- **本地体验：** 按[启动说明](docs/quickstart.md)运行，不需要模型密钥即可查看资料与处理流程。
-- **真实模型：** 支持服务端配置 Qwen、Embedding 与 Reranker，调用会计费。
-- **源码范围：** 自写前端与 Python 后端；公开版不依赖课程包，示例是构造教学条款。
+## 操作演示
 
-## 实际运行界面
+**同一份条款能回答哪些问题？** 选择教学条款 v1，先问「住院需要哪些材料」，对照回答和原文出处。再问「我的理赔材料今天收齐了吗」，看系统如何说明个人进度的查询限制。
+
+![住院材料查询、条款引用与个人进度查询边界](docs/assets/demo.gif)
+
+约 14 秒 · 本地离线模式 · 构造教学条款 · [查看原图](docs/assets/demo.gif) · [在本机复现](docs/quickstart.md) · [查看评测范围](docs/evaluation.md)
+
+<details>
+<summary>查看静态截图</summary>
 
 下图来自本项目的本地离线验收：创建账号、导入教学资料、按版本咨询、展示原文。离线输出不代表真实模型质量。
 
 ![保险顾问实际运行截图](docs/assets/screenshot.png)
 
+</details>
+
+- **本地体验：** 按[启动说明](docs/quickstart.md)运行，不需要模型密钥即可查看资料与处理流程。
+- **真实模型：** 支持服务端配置 Qwen、Embedding 与 Reranker，调用会计费。
+- **源码范围：** 自写前端与 Python 后端；公开版不依赖课程包，示例是构造教学条款。
+
 ## 它解决什么问题
+
+![ClauseGuard 保险顾问业务流程示意](docs/assets/cover.svg)
 
 | 业务中会遇到的问题 | 项目怎么处理 |
 | --- | --- |
