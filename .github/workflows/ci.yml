@@ -8,7 +8,6 @@ jobs:
     timeout-minutes: 15
     env:
       RAG_MODE: offline
-      HMX_PROVIDER_REQUESTS_ALLOWED: "false"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,7 +30,7 @@ jobs:
       - run: docker build -t insurance-agentic-rag-web:ci frontend
       - name: Start API image and check health
         run: |
-          docker run -d --name smoke-api -p 127.0.0.1:18082:8000 -e RAG_MODE=offline -e HMX_MODEL_MODE=demo -e APP_JWT_SECRET=ci-only-not-a-real-deployment-secret insurance-agentic-rag:ci
+          docker run -d --name smoke-api -p 127.0.0.1:18082:8000 -e RAG_MODE=offline -e APP_JWT_SECRET=ci-only-not-a-real-deployment-secret insurance-agentic-rag:ci
           python - <<'PY'
           import time, urllib.request
           for attempt in range(30):

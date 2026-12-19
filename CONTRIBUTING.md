@@ -1,11 +1,5 @@
-# Contributing / 参与改进
+# 贡献指南
 
-Start with a reproducible issue: input, expected behavior, actual behavior,
-model mode, source version and a redacted trace. Never attach tokens or personal documents.
+提交问题时，请附上运行模式、复现输入、预期结果和实际结果。请使用构造数据，移除凭据和个人资料。
 
-先跑零付费测试，再改一个明确问题。行为修复需要正常、失败和边界对照。
-评测数据与评分规则先固定，保留退步和失败，不覆盖原始结果。
-自己没有执行过的模型、数据库或部署检查请标为未验证。
-
-Small PRs are welcome: documentation fixes, source adapters, regression cases,
-and independently evaluated retrieval improvements. Discuss architecture changes first.
+修改行为时，请添加能复现问题的回归测试，并在仓库根目录运行 `python -m pytest -q`。检索变更请检查版本隔离、引用来源和缺失证据场景。

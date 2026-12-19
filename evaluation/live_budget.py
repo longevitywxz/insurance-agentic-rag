@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 ROOT=Path(__file__).resolve().parents[1]
 load_dotenv(ROOT/'.env')
 PATH=ROOT/'runs/live-budget.sqlite'
-MAX_REQUESTS=60 if 'insurance' in ROOT.name else 20
+MAX_REQUESTS = 60
 
 def initialize():
     PATH.parent.mkdir(exist_ok=True)
@@ -19,8 +19,8 @@ def reserve(project, operation):
         conn.execute('INSERT INTO calls(project,operation,at) VALUES (?,?,?)',(project,operation,time.time()))
 
 def key():
-    value=os.getenv('RAG_API_KEY') or os.getenv('HMX_MODEL_KEY') or os.getenv('DASHSCOPE_API_KEY')
-    if not value: raise RuntimeError('Set server-side RAG_API_KEY or HMX_MODEL_KEY')
+    value=os.getenv('RAG_API_KEY') or os.getenv('DASHSCOPE_API_KEY')
+    if not value: raise RuntimeError('Set server-side RAG_API_KEY or DASHSCOPE_API_KEY')
     return value
 
 def summary():
